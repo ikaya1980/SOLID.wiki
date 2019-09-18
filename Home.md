@@ -1,0 +1,4 @@
+SRP: Single Responsibility Principle
+"A class should have only one reason to change." (Robert Martin)
+
+Yazdığınız methodlar ve classlar sadece birşey yapması, aslında o class veya methodları projenin bakış açıcından çıkartıp, size daha geniş bir bakış açısına yönlendiriyor. Her yazdığınız class aslında bir farkli bir ürünün parçası sanki. Böylelikle birbirinden farklı görevleri yapan kodları bir amaç uğruna kullanan bir program gibi düşünebilirsiniz. Bu şekilde düşünme sistemmimizi kurabilmeli, burada şöyle birşeyde akla geliyor. bir projenin bir işlevini kaldırmak için yaptığınız işlem sadece bir kaç satır kodu silerek olabilir demeliyim. Böylelikle kendi alt projelerimizi oluşturup, bunları kullanabiliriz. 
